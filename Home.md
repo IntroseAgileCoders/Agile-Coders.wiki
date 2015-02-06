@@ -21,6 +21,17 @@ Other members might want to take a look at the **Team Expectations and Agreement
 
    VI. [Coding Obfuscation](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#vi-coding-obfuscation)
 
-* [Team Expectations and Agreements](https://github.com/jpleachon/Agile-Coders/wiki/Team-Expectations-and-Agreement)
+* [Team Expectations, Agreements and Contract](https://github.com/jpleachon/Agile-Coders/wiki/Team-Expectations-and-Agreement)
     
     I. [Members](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#members)
+   
+   II. [Team Procedures](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#team-procedures)
+
+  III. [Team Expectations](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#team-expectations)
+
+        1. Work Quality or Project Standard
+
+        2. Team Participation
+
+        3. Personal Accountability
+   IV. [Consequences for Failing to Follow Procedures and Fulfill Expectations ](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#consequences-for-failing-to-follow-procedures-and-fulfill-expectations)
