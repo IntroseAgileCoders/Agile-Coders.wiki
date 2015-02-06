@@ -22,3 +22,5 @@ Other members might want to take a look at the **Team Expectations and Agreement
    VI. [Coding Obfuscation](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#vi-coding-obfuscation)
 
 * [Team Expectations and Agreements](https://github.com/jpleachon/Agile-Coders/wiki/Team-Expectations-and-Agreement)
+    
+    I. [Members](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#members)
