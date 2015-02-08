@@ -1,29 +1,19 @@
 * [Coding Standards](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards)
 
-    I. [Structure](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#i-structure)
-
-   II. [Naming](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#ii-naming)
-
-  III. [Documentation](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#iii-documentation)
-
-   IV. [Testing](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#iv-testing)
-
-    V. [Program Design](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#v-program-design)
-
-   VI. [Coding Obfuscation](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#vi-coding-obfuscation)
-
+    - [Structure](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#i-structure)
+    - [Naming](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#ii-naming)
+    - [Documentation](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#iii-documentation)
+    - [Testing](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#iv-testing)
+    - [Program Design](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#v-program-design)
+    - [Coding Obfuscation](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#vi-coding-obfuscation)
 * [Team Expectations, Agreements and Contract](https://github.com/jpleachon/Agile-Coders/wiki/Team-Expectations-and-Agreement)
     
-    I. [Members](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#members)
-   II. [Team Procedures](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#team-procedures)
-  III. [Team Expectations](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#team-expectations)
-        1. Work Quality or Project Standard
-        2. Team Participation
-        3. Personal Accountability
-   IV. [Consequences for Failing to Follow Procedures and Fulfill Expectations ](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#consequences-for-failing-to-follow-procedures-and-fulfill-expectations)
-
+    - [Members](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#members)
+    - [Team Procedures](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#team-procedures)
+    - [Team Expectations](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#team-expectations)
+    - [Consequences for Failing to Follow Procedures and Fulfill Expectations ](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#consequences-for-failing-to-follow-procedures-and-fulfill-expectations)
 * [Platform and Team Proficiency Plan](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan)
 
-   I. [Platform](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan#platform)
-  II. [Team Proficiency](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan#team-proficiency)
- III. [Plan](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan#plan)
+    - [Platform](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan#platform)
+    - [Team Proficiency](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan#team-proficiency)
+    - [Plan](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan#plan)
