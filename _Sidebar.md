@@ -1,10 +1,15 @@
 * [Coding Standards](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards)
 
     I. [Structure](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#i-structure)
+
    II. [Naming](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#ii-naming)
+
   III. [Documentation](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#iii-documentation)
+
    IV. [Testing](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#iv-testing)
+
     V. [Program Design](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#v-program-design)
+
    VI. [Coding Obfuscation](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#vi-coding-obfuscation)
 
 * [Team Expectations, Agreements and Contract](https://github.com/jpleachon/Agile-Coders/wiki/Team-Expectations-and-Agreement)
