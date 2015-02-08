@@ -10,17 +10,17 @@
 
   * **Bachini**     -     Accomplished
 
-  * Go          -     Accomplished
+  * **Go**          -     Accomplished
   
-  * Ordinanza   -     Moderate
+  * **Ordinanza**   -     Moderate
 
-  * Lesaca      -     Moderate
+  * **Lesaca**      -     Moderate
 
-  * Uy          -     Moderate
+  * **Uy**          -     Moderate
 
-  * Quinto      -     Moderate
+  * **Quinto**      -     Moderate
 
-  * Manalo      -     Moderate
+  * **Manalo**      -     Moderate
 
 
 Accomplished -  have used extensively, have created simple to complex programs with a team
