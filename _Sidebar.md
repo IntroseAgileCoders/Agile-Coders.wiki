@@ -1,3 +1,4 @@
+* [Home](https://github.com/IntroseAgileCoders/Agile-Coders/wiki)
 * [Coding Standards](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards)
 
     - [Structure](https://github.com/jpleachon/Agile-Coders/wiki/Coding-Standards#i-structure)
