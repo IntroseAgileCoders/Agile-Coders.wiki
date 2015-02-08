@@ -35,3 +35,11 @@ Other members might want to take a look at the **Team Expectations and Agreement
 
         3. Personal Accountability
    IV. [Consequences for Failing to Follow Procedures and Fulfill Expectations ](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Team-Expectations-and-Agreement#consequences-for-failing-to-follow-procedures-and-fulfill-expectations)
+
+* [Platform and Team Proficiency Plan](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan)
+
+   I. [Platform](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan#platform)
+
+  II. [Team Proficiency](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan#team-proficiency)
+
+ III. [Plan](https://github.com/IntroseAgileCoders/Agile-Coders/wiki/Platform-and-Team-Proficiency-Plan#plan)
