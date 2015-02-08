@@ -6,9 +6,9 @@
 
 ## Team Proficiency
 
-  * Leachon     -     Accomplished
+  * **Leachon**     -     Accomplished
 
-  * Bachini     -     Accomplished
+  * **Bachini**     -     Accomplished
 
   * Go          -     Accomplished
   
@@ -23,11 +23,11 @@
   * Manalo      -     Moderate
 
 
-  Accomplished -  have used extensively, have created simple to complex programs with a team
+Accomplished -  have used extensively, have created simple to complex programs with a team
 
-  Moderate     -  have used moderately in creating simple programs alone or with a team
+Moderate     -  have used moderately in creating simple programs alone or with a team
 
-  Beginner     -  have heard, have tried creating simple programs
+Beginner     -  have heard, have tried creating simple programs
 
 ## Plan
 
